@@ -1,4 +1,4 @@
-# Data Structures Visualizer
+# Data Structures in Python
 
 A Python-based command-line application that implements fundamental data structures from scratch. The project provides an interactive menu-driven interface to perform common operations on Stack, Queue, and Singly Linked List.
 
@@ -47,7 +47,7 @@ Implemented operations:
 ## Project Structure
 
 ```
-DS_Visualizer/
+data-structures-python/
 │
 ├── main.py            # Main application menu
 ├── stack.py           # Stack implementation
@@ -62,19 +62,19 @@ DS_Visualizer/
 Clone the repository:
 
 ```bash
-git clone https://github.com/harideepdesineni/data-structures-visualizer.git
+git clone https://github.com/harideepdesineni/data-structures-python.git
 ```
 
 Navigate to the project folder:
 
 ```bash
-cd data-structures-visualizer
+cd data-structures-python
 ```
 
 Run the program:
 
 ```bash
-python main.py
+python3 main.py
 ```
 
 ## Skills Demonstrated
